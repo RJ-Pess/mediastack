@@ -1,9 +1,7 @@
 name: e2e
-# Pesado (descarrega ~8 imagens e fala com o TMDB/Servarr metadata): manual e semanal.
+# Pesado (descarrega ~8 imagens e fala com o TMDB/Servarr metadata): só manual.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '0 5 * * 1'
 permissions:
   contents: read
 jobs:
